@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>researchsite — Undergraduate Research Development &amp; Protocol Lab</title>
+  <meta name="description" content="researchsite is an independent educational initiative helping undergraduate and healthcare students turn clinical curiosity into structured research proposals in 7 days." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <span>PROTO-LAB 2027 Cohort • 7-Day Live Online Research Sprint</span>
+    <a href="#tracks" class="announcement-link">View Tracks &rarr;</a>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">rs</span>
+        <span class="brand-name">researchsite</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#curriculum">Curriculum</a>
+        <a href="#pico-lab">PICO Studio</a>
+        <a href="#pods">Research Pods</a>
+        <a href="#tracks">Tracks</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-primary btn-sm" data-open-register="Core Track">Join Cohort</button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#curriculum">Curriculum</a>
+      <a href="#pico-lab">PICO Studio</a>
+      <a href="#pods">Research Pods</a>
+      <a href="#tracks">Tracks</a>
+      <a href="#faq">FAQ</a>
+      <button class="btn btn-primary" data-open-register="Core Track">Join Cohort</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="dot"></span>
+            Independent Research Education Initiative
+          </div>
+          <h1>
+            Go from a <em>clinical question</em> to a structured research protocol in 7 days.
+          </h1>
+          <p class="hero-lead">
+            <strong>researchsite</strong> equips undergraduate and healthcare students across institutions to master scientific methodology, literature matrices, and protocol writing—without needing prior lab connections.
+          </p>
+
+          <div class="hero-cta-group">
+            <button class="btn btn-primary btn-lg" data-open-register="Core Track">
+              Reserve Your Seat
+            </button>
+            <a href="#pico-lab" class="btn btn-outline btn-lg">
+              Try PICO Studio
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-val">7 Days</span>
+              <span class="metric-label">Live Guided Sprint</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">3–5</span>
+              <span class="metric-label">Peers per Research Pod</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">3 Months</span>
+              <span class="metric-label">Recording Access</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Interactive Preview Card -->
+        <aside class="hero-card" aria-label="Sample Protocol Blueprint">
+          <div class="card-header-bar">
+            <span class="mono-tag">PROTO-LAB // SAMPLE BLUEPRINT</span>
+            <span class="status-pill">Live Review Ready</span>
+          </div>
+          <div class="blueprint-body">
+            <div class="blueprint-row">
+              <span class="bp-label">Framework</span>
+              <span class="bp-val">PICO + FINER Verified</span>
+            </div>
+            <div class="blueprint-row">
+              <span class="bp-label">Search Strategy</span>
+              <span class="bp-val mono">("Telemedicine"[MeSH]) AND ("Rural Health")</span>
+            </div>
+            <div class="blueprint-quote">
+              <p>“Among undergraduate medical students, does structured 7-day peer-reviewed protocol training improve research readiness compared to self-study?”</p>
+            </div>
+            <div class="blueprint-footer">
+              <div class="pod-avatars" aria-hidden="true">
+                <span>AK</span><span>PS</span><span>MR</span><span>+2</span>
+              </div>
+              <span class="pod-caption">Assigned to Cross-College Pod #14</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- How It Works / Pillars -->
+    <section class="pillars section-pad">
+      <div class="container">
+        <div class="section-head">
+          <span class="mono-tag">01 / METHODOLOGY</span>
+          <h2>Built for hands-on groundwork, not passive lectures.</h2>
+          <p>Every evening session pairs a concise methodological breakdown with a concrete writing deliverable you complete with your pod.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-num">01</span>
+            <h3>Question Architecture</h3>
+            <p>Transform broad clinical curiosities into sharp, testable research questions using PICO/PECO and FINER feasibility checks.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">02</span>
+            <h3>Literature Investigation</h3>
+            <p>Navigate PubMed and Google Scholar with Boolean logic, MeSH terms, and structured evidence matrices—plus responsible AI workflows.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">03</span>
+            <h3>Protocol Drafting</h3>
+            <p>Write complete rationale, study design, variable definitions, sampling plans, ethics sections, and clean citations.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">04</span>
+            <h3>Editorial Peer Review</h3>
+            <p>Participate in structured scientific editorial reviews and mock protocol defenses to spot bias and strengthen your draft.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 7-Day Curriculum -->
+    <section class="curriculum section-pad" id="curriculum">
+      <div class="container">
+        <div class="section-head">
+          <span class="mono-tag">02 / 7-DAY SPRINT</span>
+          <h2>The PROTO-LAB 2027 Schedule</h2>
+          <p>Select any day below to inspect the live session focus, hands-on deliverable, and track coverage.</p>
+        </div>
+
+        <div class="curriculum-layout">
+          <div class="day-tabs" role="tablist" aria-label="7-Day Sprint Schedule">
+            <button class="day-tab active" role="tab" aria-selected="true" data-day="1">
+              <span class="day-code">DAY 01</span>
+              <span class="day-title">Curiosity to Question</span>
+            </button>
+            <button class="day-tab" role="tab" aria-selected="false" data-day="2">
+              <span class="day-code">DAY 02</span>
+              <span class="day-title">PubMed &amp; MeSH Search</span>
+            </button>
+            <button class="day-tab" role="tab" aria-selected="false" data-day="3">
+              <span class="day-code">DAY 03</span>
+              <span class="day-title">Evidence Matrix &amp; Gaps</span>
+            </button>
+            <button class="day-tab" role="tab" aria-selected="false" data-day="4">
+              <span class="day-code">DAY 04</span>
+              <span class="day-title">Study Design &amp; Variables</span>
+            </button>
+            <button class="day-tab" role="tab" aria-selected="false" data-day="5">
+              <span class="day-code">DAY 05</span>
+              <span class="day-title">Sampling, Bias &amp; Ethics</span>
+            </button>
+            <button class="day-tab" role="tab" aria-selected="false" data-day="6">
+              <span class="day-code">DAY 06</span>
+              <span class="day-title">Protocol Assembly</span>
+            </button>
+            <button class="day-tab" role="tab" aria-selected="false" data-day="7">
+              <span class="day-code">DAY 07</span>
+              <span class="day-title">Peer Review &amp; Defense</span>
+            </button>
+          </div>
+
+          <div class="day-detail-panel" id="dayDetailPanel" role="tabpanel">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive PICO Studio (Unique Value-Add) -->
+    <section class="pico-lab section-pad" id="pico-lab">
+      <div class="container">
+        <div class="pico-wrapper">
+          <div class="pico-info">
+            <span class="mono-tag">03 / INTERACTIVE SANDBOX</span>
+            <h2>PICO Research Question Studio</h2>
+            <p>
+              Test how <strong>researchsite</strong> structures clinical curiosity. Fill in the four PICO blocks below (or load an example) to generate a formatted research question and check its FINER readiness.
+            </p>
+            <div class="pico-presets">
+              <span class="preset-label">Try an example:</span>
+              <button type="button" class="chip-btn" data-preset="telemed">Telemedicine</button>
+              <button type="button" class="chip-btn" data-preset="sleep">Medical Student Sleep</button>
+              <button type="button" class="chip-btn" data-preset="anemia">Iron Supplementation</button>
+            </div>
+
+            <div class="pico-output-box" aria-live="polite">
+              <div class="output-header">
+                <span class="mono-tag">GENERATED QUESTION</span>
+                <button type="button" class="copy-btn" id="copyPicoBtn">Copy</button>
+              </div>
+              <p id="picoOutputText" class="pico-result"></p>
+              <div class="finer-checks" id="finerChecks">
+                <span class="finer-badge">F · Feasible</span>
+                <span class="finer-badge">I · Interesting</span>
+                <span class="finer-badge">N · Novel</span>
+                <span class="finer-badge">E · Ethical</span>
+                <span class="finer-badge">R · Relevant</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="pico-form" id="picoForm">
+            <div class="form-group">
+              <label for="picoP"><strong>P</strong> — Population / Patient Group</label>
+              <input type="text" id="picoP" placeholder="e.g., undergraduate medical students in India" value="undergraduate medical students in India" />
+            </div>
+            <div class="form-group">
+              <label for="picoI"><strong>I</strong> — Intervention / Exposure</label>
+              <input type="text" id="picoI" placeholder="e.g., a 7-day structured protocol sprint" value="a 7-day structured protocol sprint" />
+            </div>
+            <div class="form-group">
+              <label for="picoC"><strong>C</strong> — Comparison (Optional)</label>
+              <input type="text" id="picoC" placeholder="e.g., unstructured self-directed reading" value="unstructured self-directed reading" />
+            </div>
+            <div class="form-group">
+              <label for="picoO"><strong>O</strong> — Primary Outcome</label>
+              <input type="text" id="picoO" placeholder="e.g., protocol completion and methodology confidence" value="protocol completion and methodology confidence" />
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Pods Section -->
+    <section class="pods section-pad" id="pods">
+      <div class="container pods-grid">
+        <div class="pods-visual">
+          <div class="pod-diagram">
+            <div class="pod-node central">
+              <span class="mono-tag">POD #08</span>
+              <strong>Cross-College Peer Circle</strong>
+              <span>4 Members · Same Track</span>
+            </div>
+            <div class="pod-members-list">
+              <div class="pod-member">
+                <span class="avatar">A</span>
+                <div>
+                  <strong>Member 1 · 2nd Year MBBS</strong>
+                  <small>Topic: Community Screening</small>
+                </div>
+              </div>
+              <div class="pod-member">
+                <span class="avatar">R</span>
+                <div>
+                  <strong>Member 2 · 3rd Year BDS</strong>
+                  <small>Topic: Oral Microbiome</small>
+                </div>
+              </div>
+              <div class="pod-member">
+                <span class="avatar">S</span>
+                <div>
+                  <strong>Member 3 · B.Pharm</strong>
+                  <small>Topic: Pharmacovigilance</small>
+                </div>
+              </div>
+              <div class="pod-member">
+                <span class="avatar">K</span>
+                <div>
+                  <strong>Member 4 · BPT</strong>
+                  <small>Topic: Rehab Adherence</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pods-copy">
+          <span class="mono-tag">04 / COLLABORATIVE LEARNING</span>
+          <h2>Learn together in small Research Pods, own your own protocol.</h2>
+          <p>
+            Research feels isolating when your campus lacks an active mentorship culture. On <strong>researchsite</strong>, every participant is placed into a 3–5 member <strong>Research Pod</strong> matched by academic stage and track.
+          </p>
+          <ul class="check-list">
+            <li>Cross-institution peer brainstorming and accountability</li>
+            <li>Structured editorial feedback on each other’s drafts</li>
+            <li>100% individual ownership of your research proposal</li>
+            <li>Live Google Meet sessions (English + Hindi conversational mix)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tracks & Pricing -->
+    <section class="tracks section-pad" id="tracks">
+      <div class="container">
+        <div class="section-head center">
+          <span class="mono-tag">05 / REGISTRATION TRACKS</span>
+          <h2>Accessible, transparent cohort pricing.</h2>
+          <p>Choose the track that matches your current research goals. Please note: tracks cannot be changed or upgraded after registration.</p>
+        </div>
+
+        <div class="tracks-grid">
+          <!-- Core Track -->
+          <article class="track-card">
+            <div class="track-top">
+              <span class="track-badge">Foundational</span>
+              <h3>Core Track</h3>
+              <div class="price">
+                <span class="currency">₹</span>249 <span class="period">/ 7-day sprint</span>
+              </div>
+              <p class="track-desc">Ideal for first-time student researchers building their first structured question and baseline proposal.</p>
+            </div>
+            <ul class="track-features">
+              <li>All 7 live online sessions (Google Meet)</li>
+              <li>PICO/PECO &amp; FINER formulation workshops</li>
+              <li>PubMed &amp; Google Scholar search templates</li>
+              <li>Baseline research proposal writing guide</li>
+              <li>Placement in a 3–5 member Research Pod</li>
+              <li>Certificate of Participation</li>
+              <li>Proposal Writing Skill Certification</li>
+              <li>3-month access to session recordings</li>
+            </ul>
+            <button class="btn btn-outline btn-full" data-open-register="Core Track">Select Core Track</button>
+          </article>
+
+          <!-- Studio / Advanced Track -->
+          <article class="track-card featured">
+            <div class="track-top">
+              <span class="track-badge accent">Recommended · Full Studio</span>
+              <h3>Studio Track</h3>
+              <div class="price">
+                <span class="currency">₹</span>399 <span class="period">/ 7-day sprint</span>
+              </div>
+              <p class="track-desc">For students ready to build a complete, ethics-ready protocol with sampling, statistics, and editorial review.</p>
+            </div>
+            <ul class="track-features">
+              <li><strong>Everything in Core Track</strong>, plus:</li>
+              <li>Detailed study methodology &amp; operational definitions</li>
+              <li>Sampling strategy &amp; sample size calculation lab</li>
+              <li>Data collection tool &amp; preliminary stats plan</li>
+              <li>Bias, confounding &amp; ethics committee prep</li>
+              <li>Mock research defense &amp; editorial critique</li>
+              <li><strong>Scientific Editorial Review Skill Certification</strong></li>
+            </ul>
+            <button class="btn btn-primary btn-full" data-open-register="Studio Track">Select Studio Track</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq section-pad" id="faq">
+      <div class="container faq-container">
+        <div class="section-head">
+          <span class="mono-tag">06 / FAQ &amp; POLICIES</span>
+          <h2>Common Questions</h2>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Who is researchsite designed for?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>researchsite is built primarily for undergraduate medical, dental, pharmacy, nursing, physiotherapy, and allied healthcare students who want to learn scientific methodology and draft their first research proposal independently.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Can I switch or upgrade my track after registering?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>No. Once your registration is confirmed, track changes, upgrades, and seat transfers are not permitted so that Research Pod allocations remain balanced.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Do you guarantee journal publication or university credits?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>No. researchsite is an independent educational initiative. We provide structured training, protocol templates, peer review, and skill certifications—not accredited university degrees, clinical/medical consultations, institutional placements, or guaranteed journal publications.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              What if I miss a live evening session?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>All registered participants receive access to session recordings for 3 months after the sprint concludes, along with WhatsApp community updates and downloadable templates.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">rs</span>
+          <span class="brand-name">researchsite</span>
+        </a>
+        <p class="footer-disclaimer">
+          researchsite is an independent educational platform for scientific and clinical research literacy. It does not offer medical advice, clinical treatment, accredited degrees, or guaranteed academic publishing.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Program</h4>
+        <a href="#curriculum">7-Day Schedule</a>
+        <a href="#pico-lab">PICO Studio</a>
+        <a href="#pods">Research Pods</a>
+        <a href="#tracks">Tracks &amp; Pricing</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Support Desk</h4>
+        <p>Mon–Sat · 10:00 AM – 6:00 PM IST</p>
+        <a href="mailto:hello@researchsite.org">hello@researchsite.org</a>
+        <p class="footer-loc">Mumbai, Maharashtra, India</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2027 researchsite. Educational use &amp; skill development. &middot; Operated by Karan Jadhav &middot; Managed by Ramkrushna Jadhav</span>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Registration Modal -->
+  <div class="modal-backdrop" id="registerModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close registration modal">&times;</button>
+      <div id="registerFormView">
+        <span class="mono-tag">PROTO-LAB 2027 // ENROLLMENT</span>
+        <h3 id="modalTitle">Reserve your seat</h3>
+        <p class="modal-sub">Complete your cohort profile to preview your Research Pod assignment.</p>
+
+        <form id="registrationForm">
+          <div class="form-group">
+            <label for="regTrack">Selected Track</label>
+            <select id="regTrack" required>
+              <option value="Core Track">Core Track — ₹249 INR</option>
+              <option value="Studio Track">Studio Track — ₹399 INR</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="regName">Full Name</label>
+              <input type="text" id="regName" required placeholder="e.g., Ananya Sharma" />
+            </div>
+            <div class="form-group">
+              <label for="regEmail">Email Address</label>
+              <input type="email" id="regEmail" required placeholder="you@college.edu" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="regCollege">Institution / College</label>
+              <input type="text" id="regCollege" required placeholder="e.g., Seth GS Medical College" />
+            </div>
+            <div class="form-group">
+              <label for="regStage">Academic Stage</label>
+              <select id="regStage" required>
+                <option value="1st–2nd Year UG">1st–2nd Year UG</option>
+                <option value="3rd–Final Year UG">3rd–Final Year UG</option>
+                <option value="Intern / Post-UG">Intern / Post-UG</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="regInterest">Primary Research Interest</label>
+            <input type="text" id="regInterest" required placeholder="e.g., Public Health, Pharmacology, AI in Diagnostics" />
+          </div>
+          <p class="policy-note">Note: Track selections are final once confirmed.</p>
+          <button type="submit" class="btn btn-primary btn-full">Complete Demo Registration</button>
+        </form>
+      </div>
+
+      <div id="registerSuccessView" hidden>
+        <span class="mono-tag success-tag">SEAT PRE-RESERVED</span>
+        <h3>Welcome to researchsite!</h3>
+        <p id="successSummary"></p>
+        <div class="pod-ticket" id="podTicket"></div>
+        <button class="btn btn-outline btn-full" id="doneModalBtn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
